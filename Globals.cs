@@ -33,7 +33,7 @@ namespace CarShowRace
                     if (i == index)
                     {
                         Console.ForegroundColor = arrowColor;
-                        Console.Write("► ");
+                        Console.Write("> ");
                         Console.ResetColor();
                     }
                     else
